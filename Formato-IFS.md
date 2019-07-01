@@ -36,4 +36,8 @@ struct ifs_glyph {
     byte    bitmap[alto*ancho]; // Mapa de bits
 };
 ```
--- wip --
+Como aclaración se muestra a continuación un ejemplo de lo que representan estos valores.
+
+**IMPORTANTE:** Obsérvese que el bit menos significativo de cada byte se sitúa gráficamente a la **izquierda**.
+
+![](https://raw.githubusercontent.com/vii1/DIV/master/formats/ifs_glyph.png)
