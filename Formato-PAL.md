@@ -1,0 +1,5 @@
+DIV está limitado al uso de modos de vídeo VGA/SVGA de 8 bits por pixel, lo que le permite un máximo de 256 colores mostrados simultáneamente en pantalla. El estándar en estos modos es permitir definir cada color mediante sus componentes RGB permitiendo un valor de entre 0 y 63 inclusive para cada valor, lo cual nos da una posibilidad de 262.144 colores diferentes, de los cuales sólo podemos mostrar 256 en pantalla simultáneamente en todo momento.
+
+El formato PAL está diseñado para almacenar estas paletas de 256 colores, además de lo que en DIV se llaman gamas de color: secuencias de colores (32 como máximo) que podemos seleccionar de la paleta a nuestro gusto para que DIV calcule gradientes entre ellos. Podemos definir hasta 16 gamas. Sólo tienen utilidad en el editor gráfico de DIV, no son accesibles desde los juegos hechos en DIV.
+
+-- wip --
