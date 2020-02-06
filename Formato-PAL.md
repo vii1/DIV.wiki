@@ -2,4 +2,43 @@ DIV está limitado al uso de modos de vídeo VGA/SVGA de 8 bits por pixel, lo qu
 
 El formato PAL está diseñado para almacenar estas paletas de 256 colores, además de lo que en DIV se llaman gamas de color: secuencias de colores (32 como máximo) que podemos seleccionar de la paleta a nuestro gusto para que DIV calcule gradientes entre ellos. Podemos definir hasta 16 gamas. Sólo tienen utilidad en el editor gráfico de DIV, no son accesibles desde los juegos hechos en DIV.
 
--- wip --
+La cabecera del fichero es muy simple:
+
+```cpp
+struct pal_header {
+    char    magic[7];   // "pal\x1A\x0D\0A\0"
+    byte    version;    // 0
+};
+```
+
+A continuación encontramos la definición de los 256 colores, simplemente un byte por componente:
+
+```cpp
+struct pal_rgb {
+    byte    r, g, b;    // 0..63
+};
+
+pal_rgb colors[256];
+```
+
+Y finalmente la definición de las 16 gamas. Como hemos dicho, esta información es irrelevante para los juegos, pero para que el IDE acepte el fichero PAL, las gamas deben estar presentes y con el formato correcto.
+
+```cpp
+enum range_type {
+    DIRECT  = 0,    // Directa de paleta
+    EDIT1   = 1,    // Editable cada color
+    EDIT2   = 2,    // Editable cada 2 colores
+    EDIT4   = 4,    // Editable cada 4 colores
+    EDIT8   = 8     // Editable cada 8 colores
+};
+
+struct pal_range {
+    byte        n_colors;   // 8, 16 o 32
+    range_type  type;
+    byte        fixed;      // 0=editable, 1=fija
+    byte        black;      // color negro?? (suele ser 0)
+    byte        colors[32]; // colores de la gama
+};
+
+pal_range ranges[16];
+```
