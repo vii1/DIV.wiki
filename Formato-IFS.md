@@ -32,7 +32,7 @@ struct ifs_glyph {
     int     alto;               // Altura del bitmap
     int     inc_y;              // Desplazamiento vertical del bitmap
     int     ancho;              // Anchura del bitmap en bytes
-    int     ancho_pixels;       // Anchura del glifo del pixels
+    int     ancho_pixels;       // Anchura del glifo en pixels
     byte    bitmap[alto*ancho]; // Mapa de bits
 };
 ```
