@@ -64,6 +64,8 @@ struct map_cpoint {
 };
 ```
 
+Los puntos de control **deben estar dentro de las dimensiones del mapa**. Si alguno no lo está, se considera que ese punto de control no está definido. DIV suele usar coordenadas con valor -1 (0xFFFF) para indicar puntos de control no definidos.
+
 ## Mapa de bits
 
 Finalmente se encuentran los bytes que definen el gráfico, que serán un total de `width`*`height` bytes.
