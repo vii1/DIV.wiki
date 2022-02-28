@@ -12,3 +12,7 @@ Aquí se documentan los formatos de archivo propios de DIV Games Studio.
   * [MAP](Formato-MAP): Gráficos individuales
   * [PAL](Formato-PAL): Archivos de paletas de color
   * [WLD](Formato-WLD): Mapas 3D para [Modo-8](Modo-8)
+* Formatos usados por los juegos
+  * [PAK](Formato-PAK): Contenedor de recursos
+* Formatos usados por el instalador de juegos
+  * [STP](Formato-STP): Contenedor de ficheros instalables, opcionalmente multi-volumen, muy similar a [PAK](Formato-PAK)
