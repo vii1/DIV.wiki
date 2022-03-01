@@ -350,7 +350,7 @@ C:\TMP>dir recovery
  El volumen de la unidad C es C_DRIVE
  El número de serie del volumen es: 9C5A-FDC0
 
- Directorio de C:\TMP
+ Directorio de C:\TMP\recovery
 
 01/03/2022  16:32    <DIR>          .
 01/03/2022  16:32    <DIR>          ..
