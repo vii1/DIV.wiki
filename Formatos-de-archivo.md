@@ -1,6 +1,9 @@
 Aquí se documentan los formatos de archivo propios de DIV Games Studio.
 
 * Formatos usados en el IDE
+  * Ayuda
+    * [HELP.DIV](HELP.DIV): Fichero de ayuda
+    * [HELP.IDX](HELP.IDX): Índice para el fichero de ayuda
   * Generador de fuentes
     * [IFS](Formato-IFS): Siluetas base para fuentes de letra
   * Generador de sprites
