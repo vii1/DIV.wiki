@@ -11,7 +11,7 @@ Al igual que los demás formatos gráficos de DIV, el FNT está limitado a 256 c
 ## Cabecera
 
 ```cpp
-struct map_header {
+struct fnt_header {
     char    magic[7];   // "fnt\x1A\x0D\x0A\0"
     byte    version;    // 0
 };
