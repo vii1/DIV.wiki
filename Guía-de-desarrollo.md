@@ -1,13 +1,13 @@
 # Programar y trabajar en el proyecto
 
-* [Cómo instalar Watcom](Como-instalar-Watcom)
-* [Cómo compilar DIV](Como-compilar-DIV)
-* [Cómo arrancar DIV](Como-arrancar-DIV)
-* [Cómo depurar DIV](Como-depurar-DIV)
+* [Cómo instalar Watcom](Cómo-instalar-Watcom)
+* [Cómo compilar DIV](Cómo-compilar-DIV)
+* [Cómo arrancar DIV](Cómo-arrancar-DIV)
+* [Cómo depurar DIV](Cómo-depurar-DIV)
 
 # Comunidad
 
-* [Cómo informar de bugs](Como-informar-de-bugs)
-* [Cómo colaborar](Como-colaborar)
-* [Dónde buscar información](Donde-buscar-informacion)
-* [Código de conducta](Codigo-de-conducta)
+* [Cómo informar de bugs](Cómo-informar-de-bugs)
+* [Cómo colaborar](Cómo-colaborar)
+* [Dónde buscar información](Dónde-buscar-información)
+* [Código de conducta](Código-de-conducta)
