@@ -24,7 +24,7 @@ Para usar esta característica en **DOSBOX-X** debemos arrancar el emulador pas�
 * **Disponible en:** Máquina real con tarjeta de red, DOSBOX-X, PCem?
 
 Watcom Debugger tiene diversas opciones para depurar en remoto a través de la red. Seguramente la más útil es usar TCP/IP, para lo cual debemos seguir ciertos requisitos:
-* Disponer de una máquina con una tarjeta de red soportada. DOSBOX-X es capaz de emular una tarjeta NE2000.
+* Disponer de una máquina con una tarjeta de red soportada. DOSBOX-X y PCem son capaces de emular una tarjeta NE2000.
 * Instalar un **packet driver**. Hay muchos que se pueden encontrar por Internet, y con suerte el mismo fabricante tendrá uno disponible (Intel, por ejemplo).
 * [Configurar **WATTCP**](http://www.jkmicro.com/wattcp_start.pdf), que es la librería que usa Watcom para la comunicación TCP/IP en MS-DOS.
 * Arrancar `TCPSERV -tr=rsi` en la máquina servidor, desde el directorio donde tengamos instalado el DIV que queremos depurar.
