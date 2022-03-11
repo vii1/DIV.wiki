@@ -1,4 +1,4 @@
-El formato FPG (Fichero Para Gráficos), como su nombre indica es un contenedor para almacenar múltiples gráficos en un solo archivo. Internamente todos los gráficos se almacenan en un formato similar al [formato MAP](Formato-MAP), por lo que hereda sus mismas características, incluyendo la posibilidad de incluir una descripción y puntos de control.
+El formato FPG (Fichero Para Gráficos), como su nombre indica es un contenedor para almacenar múltiples gráficos en un solo archivo. Internamente todos los gráficos se almacenan en un formato similar al [[formato MAP]], por lo que hereda sus mismas características, incluyendo la posibilidad de incluir una descripción y puntos de control.
 
 Una limitación importante es que todos los gráficos dentro de un FPG deben compartir la misma paleta de color. Esto es más que nada por comodidad y simplicidad ya que, puesto que durante la ejecución del juego sólo podemos tener una paleta activa a la vez, al dibujar varios gráficos en pantalla sabremos que se dibujan con los colores correctos si todos provienen de un mismo FPG.
 
@@ -78,4 +78,4 @@ El campo `description` es el que se usa para mostrar la descripción del gráfic
 
 El campo `filename` contiene, si aplica, el nombre del fichero original desde el que se importó el gráfico. Cuando se extrae un gráfico desde un FPG, por defecto se le dará el nombre de fichero que contenga este campo.
 
-El resto de campos son equivalentes a los correspondientes del [formato MAP](Formato-MAP).
+El resto de campos son equivalentes a los correspondientes del [[formato MAP]].
