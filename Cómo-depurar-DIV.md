@@ -34,7 +34,7 @@ En la máquina cliente, arrancaremos `WD -tr=tcp;<SERVER> <EJECUTABLE> <PARÁMET
 
 Enlaces útiles:
 * [DOS TCP/IP Networking with Packet Drivers](https://www.brutman.com/Dos_Networking/dos_networking.html), guía muy completa que además enlaza a otras páginas con información sobre el tema.
-* [Manual de Watcom Debugger](ftp://ftp.openwatcom.org/manuals/current/tools.pdf). Puedes encontrarlo también en tu instalación de Watcom.
+* [Manual de Watcom Debugger](ftp://ftp.openwatcom.org/manuals/current/wd.pdf). Puedes encontrarlo también en tu instalación de Watcom.
 
 ## Sacar logs por el puerto serie
 
