@@ -1,4 +1,4 @@
-**Unpak** es una herramienta que permite examinar y extraer el contenido de archivos [PAK](Formato-PAK) y [STP](Formato-STP), usados en los juegos creados con DIV y los instaladores, respectivamente.
+**Unpak** es una herramienta que permite examinar y extraer el contenido de archivos [[PAK|Formato PAK]] y [[STP|Formato STP]], usados en los juegos creados con DIV y los instaladores, respectivamente.
 
 Los archivos PAK contienen los recursos de un juego y acompañan al ejecutable de éste cuando seleccionamos la opción **Empaquetar archivos** al generar el instalador.
 
