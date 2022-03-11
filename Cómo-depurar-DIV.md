@@ -31,7 +31,7 @@ Watcom Debugger tiene diversas opciones para depurar en remoto a través de la r
 * Arrancar `WD -tr=tcp;<SERVER> <EJECUTABLE> <PARÁMETROS>`, donde <SERVER> es la IP de la máquina servidor. Podemos añadir `:` y el número de puerto. Para la versión gráfica en Windows podemos usar `WDW` con los mismos parámetros.
 
 Enlaces útiles:
-* [DOS TCP/IP Networking with Packet Drivers](https://www.brutman.com/Dos_Networking/dos_networking.html), guía muy completa que tiene 
+* [DOS TCP/IP Networking with Packet Drivers](https://www.brutman.com/Dos_Networking/dos_networking.html), guía muy completa que además enlaza a otras páginas con información sobre el tema.
 * [Manual de Watcom Debugger](ftp://ftp.openwatcom.org/manuals/current/tools.pdf). Puedes encontrarlo también en tu instalación de Watcom.
 
 ## Sacar logs por el puerto serie
