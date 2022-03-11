@@ -17,7 +17,7 @@ La cabecera de los FPG no puede ser más sencilla. Tan sólo incluye la habitual
 
 ## Paleta
 
-Los datos de la paleta de color tienen exactamente la misma estructura que la descrita en los [ficheros PAL](Formato-PAL). Diríjase al artículo del [formato PAL](Formato-PAL) para más detalles. 
+Los datos de la paleta de color tienen exactamente la misma estructura que la descrita en los [[ficheros PAL|Formato PAL]]. Diríjase al artículo del [[formato PAL]] para más detalles. 
 
 ```cpp
 struct pal_rgb {
@@ -48,7 +48,7 @@ struct fpg_palette {
 
 ## Mapas
 
-A continuación nos encontramos en secuencia toda la información de los gráficos, cada uno formado por una cabecera, la lista de puntos de control (si existe) y el mapa de bits en sí. Nótese que esta cabecera guarda similitudes con la del [formato MAP](Formato-MAP) pero tiene algunas diferencias importantes.
+A continuación nos encontramos en secuencia toda la información de los gráficos, cada uno formado por una cabecera, la lista de puntos de control (si existe) y el mapa de bits en sí. Nótese que esta cabecera guarda similitudes con la del [[formato MAP]] pero tiene algunas diferencias importantes.
 
 ```cpp
 struct map_cpoint {
@@ -74,7 +74,7 @@ El siguiente campo indica la **longitud en bytes de la entrada**, es decir, de l
 
 **NOTA**: Fenix lee y escribe los FPG de forma diferente, ignorando completamente el campo `length` y rellenándolo con datos aleatorios. Por eso, es muy posible que FPGs creados con Fenix (y derivados) y herramientas pensadas para Fenix **no puedan leerse desde DIV Games Studio**. Estos ficheros requieren que se corrijan sus campos `length` para que DIV pueda leerlos.
 
-El campo `description` es el que se usa para mostrar la descripción del gráfico en el entorno de DIV. Si el gráfico se importa desde un fichero [MAP](Formato-MAP), por defecto se usará la misma descripción que éste contenga en su cabecera.
+El campo `description` es el que se usa para mostrar la descripción del gráfico en el entorno de DIV. Si el gráfico se importa desde un fichero [[MAP|Formato MAP]], por defecto se usará la misma descripción que éste contenga en su cabecera.
 
 El campo `filename` contiene, si aplica, el nombre del fichero original desde el que se importó el gráfico. Cuando se extrae un gráfico desde un FPG, por defecto se le dará el nombre de fichero que contenga este campo.
 
