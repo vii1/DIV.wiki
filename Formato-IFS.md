@@ -1,4 +1,4 @@
-IFS es el formato en que se incluyen los outlines de fuentes en DIV que luego se usan desde el generador de fuentes para crear fuentes personalizadas con color, textura, sombra, etc., que una vez generadas se almacenan en [formato FNT](Formato-FNT) que es el formato de fuente apto para usar en los juegos hechos en DIV.
+IFS es el formato en que se incluyen los outlines de fuentes en DIV que luego se usan desde el generador de fuentes para crear fuentes personalizadas con color, textura, sombra, etc., que una vez generadas se almacenan en [[formato FNT]] que es el formato de fuente apto para usar en los juegos hechos en DIV.
 
 Originalmente, los ficheros IFS se podían crear con la utilidad TurboIFS incluida con DIV, un pequeño programa para Windows que generaba un fichero IFS a partir de una fuente TrueType. Sin embargo, este programa no solía convertir correctamente los acentos y otros caracteres especiales, y nunca dispusimos del código fuente.
 
