@@ -23,7 +23,7 @@ Nombre | Código fuente | Descripción
 -------|---------------|------------
 bin2h | [tools/bin2h](https://github.com/vii1/DIV/tree/master/tools/bin2h) | Se usa para convertir el div_stub en una cabecera ([div_stub.h](https://github.com/vii1/DIV/blob/master/src/div/div_stub.h)). De momento NO se usa, ver la descripción de div_stub más arriba.
 testdll | [tools/testdll](https://github.com/vii1/DIV/tree/master/tools/testdll) | Permite verificar que una DLL carga correctamente en DIV (comparte el mismo código para ello). Además permite examinar una DLL para saber qué partes de la API utiliza y qué funciones exporta.
-unpak | [tools/unpak](https://github.com/vii1/DIV/tree/master/tools/unpak) | Permite examinar y descomprimir archivos [PAK](Formato-PAK) y [STP](Formato-STP). Está diseñado para ser capaz de recuperar toda la información posible incluso si el archivo está incompleto o corrupto.
+unpak | [tools/unpak](https://github.com/vii1/DIV/tree/master/tools/unpak) | Permite examinar y descomprimir archivos [[PAK|Formato PAK]] y [[STP|Formato STP]]. Está diseñado para ser capaz de recuperar toda la información posible incluso si el archivo está incompleto o corrupto.
 
 # Utilidades
 
@@ -31,8 +31,8 @@ Estos programas son accesorios a DIV. Se incluían en la distribución original 
 
 Nombre | Ubicación | Descripción
 -------|-----------|------------
-DC.EXE | \SYSTEM | Programa de (des)cifrado de archivos con una encriptación XOR básica. Servía para (des)cifrar algunos archivos de DIV que se incluían cifrados (concretamente los \*.DEF y los LENGUAJE.\*). No es compatible con las funciones `encode_file` y `decode_file` de DIV 2 ya que usa una cabecera diferente (ver [Ficheros encriptados](Ficheros-Encriptados))
+DC.EXE | \SYSTEM | Programa de (des)cifrado de archivos con una encriptación XOR básica. Servía para (des)cifrar algunos archivos de DIV que se incluían cifrados (concretamente los \*.DEF y los LENGUAJE.\*). No es compatible con las funciones `encode_file` y `decode_file` de DIV 2 ya que usa una cabecera diferente (ver [[Ficheros encriptados]])
 DEL_DIV.EXE | \SYSTEM | Desinstalador de DIV
-PCM2WAV.EXE | \SYSTEM | Convierte archivos [PCM](Formato-PCM) a WAV.
-PCX2MAP.EXE | \SYSTEM | Convierte archivos PCX a [MAP](Formato-MAP).
-TURBOIFS.EXE | \SYSTEM | Programa para Win32 que permite generar archivos [IFS](Formato-IFS) a partir de fuentes TrueType de Windows. Por desgracia la conversión del juego de caracteres tenía algún fallo y no generaba caracteres especiales ni acentos.
+PCM2WAV.EXE | \SYSTEM | Convierte archivos en [[formato PCM]] a WAV.
+PCX2MAP.EXE | \SYSTEM | Convierte archivos PCX a [[formato MAP]].
+TURBOIFS.EXE | \SYSTEM | Programa para Win32 que permite generar archivos en [[formato IFS]] a partir de fuentes TrueType de Windows. Por desgracia la conversión del juego de caracteres tenía algún fallo y no generaba caracteres especiales ni acentos.
