@@ -45,7 +45,7 @@ Genera un enlace de hipertexto al artículo numerado `N` con el texto `texto`.
 
 `{+N,C}{-}` o `{+N,C}Párrafo de texto{-}`
 
-La imagen se obtiene del fichero HELP.FIG, que en realidad es un [FPG](Formato-FPG).
+La imagen se obtiene del fichero HELP.FIG, que en realidad es un [[FPG|Formato FPG]].
 * `N` es el código de la imagen dentro del FPG.
 * `C` es un código de centrado:
   * **0**: izquierda
