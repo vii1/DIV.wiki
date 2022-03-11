@@ -2,7 +2,7 @@ El formato FNT es el formato de fuente de letra que tiene dos funciones en DIV:
 * Se pueden cargar desde los juegos hechos en DIV y usarse para mostrar textos en pantalla.
 * Se pueden usar desde el editor gráfico de DIV para incorporar texto en los gráficos.
 
-Se pueden generar con el generador de fuentes incluido en el entorno de DIV, que a su vez se basa en el [formato IFS](Formato-IFS) para obtener las siluetas de los caracteres con el tipo de letra y tamaño deseados.
+Se pueden generar con el generador de fuentes incluido en el entorno de DIV, que a su vez se basa en el [[formato IFS]] para obtener las siluetas de los caracteres con el tipo de letra y tamaño deseados.
 
 Alternativamente, se pueden crear importando un mapa que contenga los 256 caracteres separados entre sí y de los bordes de la imagen por un margen de 1 pixel, que debe rellenarse con un color distinto al 0 (transparente). Los caracteres que deseen omitirse deben aparecer en el mapa también, pero consistiendo en únicamente un pixel transparente. Esto le indicará al importador que ese carácter no debe incluirse en la fuente.
 
@@ -21,7 +21,7 @@ La cabecera tan sólo incluye la cadena de identificación del formato y el núm
 
 ## Paleta
 
-Los datos de la paleta de color tienen exactamente la misma estructura que la descrita en los [ficheros PAL](Formato-PAL). Diríjase al artículo del [formato PAL](Formato-PAL) para más detalles. 
+Los datos de la paleta de color tienen exactamente la misma estructura que la descrita en los [[ficheros PAL|Formato PAL]]. Diríjase al artículo del [[formato PAL]] para más detalles. 
 
 ```cpp
 struct pal_rgb {
