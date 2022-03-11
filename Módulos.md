@@ -23,7 +23,7 @@ Nombre | Código fuente | Descripción
 -------|---------------|------------
 bin2h | [tools/bin2h](https://github.com/vii1/DIV/tree/master/tools/bin2h) | Se usa para convertir el div_stub en una cabecera ([div_stub.h](https://github.com/vii1/DIV/blob/master/src/div/div_stub.h)). De momento NO se usa, ver la descripción de div_stub más arriba.
 testdll | [tools/testdll](https://github.com/vii1/DIV/tree/master/tools/testdll) | Permite verificar que una DLL carga correctamente en DIV (comparte el mismo código para ello). Además permite examinar una DLL para saber qué partes de la API utiliza y qué funciones exporta.
-unpak | [tools/unpak](https://github.com/vii1/DIV/tree/master/tools/unpak) | Permite examinar y descomprimir archivos [[PAK|Formato PAK]] y [[STP|Formato STP]]. Está diseñado para ser capaz de recuperar toda la información posible incluso si el archivo está incompleto o corrupto.
+unpak | [tools/unpak](https://github.com/vii1/DIV/tree/master/tools/unpak) | Permite examinar y descomprimir archivos en [[formato PAK]] y [[formato STP]]. Está diseñado para ser capaz de recuperar toda la información posible incluso si el archivo está incompleto o corrupto.
 
 # Utilidades
 
