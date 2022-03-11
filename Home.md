@@ -1,5 +1,5 @@
-* [Historia de DIV](Historia-de-DIV)
-* [Estructura de DIV](Estructura)
-* [Formatos de archivo](Formatos-de-archivo)
-* [Herramientas](Herramientas)
-* [Guía de desarrollo](Guía-de-desarrollo)
+* [[Historia de DIV]]
+* [[Estructura de DIV]]
+* [[Formatos de archivo]]
+* [[Herramientas]]
+* [[Guía de desarrollo]]
