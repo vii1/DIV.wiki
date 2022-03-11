@@ -17,13 +17,13 @@ struct map_header {
 
 Como vemos, la cabecera contiene, además de la habitual cadena identificadora y el número de versión, la información basica de la imagen, como la anchura (`width`) y altura (`height`).
 
-El valor `code` se tiene en cuenta a la hora de agregar el gráfico a un [fichero FPG](Formato-FPG). Ya que todos los gráficos en un FPG deben tener un identificador numérico asociado, al agregar a un FPG un gráfico proveniente de un MAP, el entorno de DIV introducirá por defecto el valor `code` almacenado en dicho MAP. Asimismo, cuando exportamos un gráfico desde un FPG, éste tendrá ya en su valor `code` el código que tuviese asociado en el FPG.
+El valor `code` se tiene en cuenta a la hora de agregar el gráfico a un [[fichero FPG|Formato FPG]]. Ya que todos los gráficos en un FPG deben tener un identificador numérico asociado, al agregar a un FPG un gráfico proveniente de un MAP, el entorno de DIV introducirá por defecto el valor `code` almacenado en dicho MAP. Asimismo, cuando exportamos un gráfico desde un FPG, éste tendrá ya en su valor `code` el código que tuviese asociado en el FPG.
 
 El campo `description` contiene una descripción de hasta 32 caracteres. Su funcionamiento es similar al de `code`: la descripción se mantendrá cuando importemos un MAP a un FPG y también cuando lo exportemos. La codificación que se usa para esta cadena es **CP850**.
 
 ## Paleta
 
-Los datos de la paleta de color tienen exactamente la misma estructura que la descrita en los [ficheros PAL](Formato-PAL). Diríjase al artículo del [formato PAL](Formato-PAL) para más detalles. 
+Los datos de la paleta de color tienen exactamente la misma estructura que la descrita en los [[ficheros PAL|Formato PAL]]. Diríjase al artículo del [[formato PAL]] para más detalles. 
 
 ```cpp
 struct pal_rgb {
