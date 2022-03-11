@@ -1,6 +1,6 @@
 HELP.DIV es el fichero que contiene el sistema de ayuda electrónica incluido en DIV. Está en un formato de texto plano y usa un sistema de marcado muy simple al estilo de HTML, TROFF o MarkDown. El formato está documentado al inicio del propio archivo HELP.DIV.
 
-Véase también: [HELP.IDX](HELP.IDX)
+Véase también: [[HELP.IDX]]
 
 # Sintaxis
 
