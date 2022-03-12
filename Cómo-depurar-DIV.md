@@ -30,7 +30,7 @@ Watcom Debugger tiene diversas opciones para depurar en remoto a través de la r
 
 Con todo preparado, podemos arrancar `TCPSERV -tr=rsi` en la máquina servidor, desde el directorio donde tengamos instalado el DIV que queremos depurar.
 
-En la máquina cliente, arrancaremos `WD -tr=tcp;<SERVER> <EJECUTABLE> <PARÁMETROS>`, donde <SERVER> es la IP de la máquina servidor. Podemos añadir `:` y el número de puerto. Para la versión gráfica en Windows podemos usar `WDW` con los mismos parámetros.
+En la máquina cliente, arrancaremos `WD -tr=tcp;<SERVER> <EJECUTABLE> <PARÁMETROS>`, donde `<SERVER>` es la IP de la máquina servidor. Podemos añadir `:` y el número de puerto. Para la versión gráfica en Windows podemos usar `WDW` con los mismos parámetros.
 
 Enlaces útiles:
 * [DOS TCP/IP Networking with Packet Drivers](https://www.brutman.com/Dos_Networking/dos_networking.html), guía muy completa que además enlaza a otras páginas con información sobre el tema.
