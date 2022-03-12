@@ -12,6 +12,6 @@ Los primeros extensores de DOS requerían ser ejecutados explícitamente, pasán
 
 Los desarrolladores originales de DIV decidieron modificar el _stub_ para darle más trabajo aparte de simplemente buscar DOS4GW y ejecutarlo. Puede encontrarse en el árbol del proyecto con el nombre [wstub](https://github.com/vii1/DIV/tree/master/src/wstub) (la 'w' es de Watcom, ya que es un _stub_ modificado a partir del que se incluía con Watcom). Su tarea ahora no es arrancar un único proceso, sino varios distintos dependiendo de la CPU detectada y de las acciones del usuario. A continuación se muestra un diagrama de flujo (aproximado, simplificado) de las tareas que involucran a _wstub_:
 
-![Diagrama de flujo de wstub](https://user-images.githubusercontent.com/5911847/158017364-1efaecc9-138f-4e1c-8898-4da1b5373832.svg)
+![Diagrama de flujo de wstub](https://user-images.githubusercontent.com/5911847/158023260-4baf5da2-b69e-4e90-872c-73a91a812565.svg)
 
 **_POR HACER…_**
