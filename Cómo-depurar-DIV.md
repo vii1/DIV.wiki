@@ -37,6 +37,7 @@ En la máquina cliente, arrancaremos `WD -tr=tcp;<SERVER> <EJECUTABLE> <PARÁMET
 Enlaces útiles:
 * [DOS TCP/IP Networking with Packet Drivers](https://www.brutman.com/Dos_Networking/dos_networking.html), guía muy completa que además enlaza a otras páginas con información sobre el tema.
 * [Manual de Watcom Debugger](ftp://ftp.openwatcom.org/manuals/current/wd.pdf). Puedes encontrarlo también en tu instalación de Watcom.
+* [Setting up networking in DOSBox-X](https://dosbox-x.com/wiki/Guide%3ASetting-up-networking-in-DOSBox%E2%80%90X). Cómo configurar y probar correctamente la tarjeta de red en DOSBOX-X
 
 ## Sacar logs por el puerto serie
 
